@@ -1,0 +1,15 @@
+# Portfolio 2027 - Apache Configuration (XAMPP Compatible)
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Optional clean URLs for project details: /project/slug
+    RewriteRule ^project/([a-zA-Z0-9\-]+)/?$ project-detail.php?slug=$1 [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

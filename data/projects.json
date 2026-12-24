@@ -1,0 +1,118 @@
+[
+  {
+    "id": 1,
+    "slug": "ecommerce-sales-dashboard",
+    "title": "E-Commerce Sales Dashboard",
+    "category": "Data Analytics",
+    "short_description": "Interactive Power BI dashboard analyzing sales, profit margins, and customer performance using DAX and MySQL.",
+    "description": "Developed an interactive dashboard in Power BI using DAX to analyze sales, profit, and customer performance. Used DAX calculations to analyze total sales, profit margins, and performance rankings for actionable insights.",
+    "highlights": [
+      "Used DAX calculations to track total sales, profit margins, and performance rankings.",
+      "Interactive visual views for sales, profit, and customer performance analysis.",
+      "Backed by structured MySQL data modeling."
+    ],
+    "technologies": ["MySQL", "Power BI", "DAX"],
+    "image": "",
+    "github_url": "https://github.com/sarthakpanbude",
+    "live_url": "",
+    "featured": true,
+    "status": "Completed",
+    "accent": "blue"
+  },
+  {
+    "id": 2,
+    "slug": "election-result-power-bi-dashboard",
+    "title": "Election Result Power BI Dashboard",
+    "category": "Data Analytics",
+    "short_description": "2024 election results visualized with donut, line, area, and filled-map charts plus dynamic slicers.",
+    "description": "Visualized 2024 election results using donut, line, area and filled-map charts. Added slicers to explore results by leading party, margin and constituency.",
+    "highlights": [
+      "Multi-chart storytelling with donut, line, area, and filled-map visuals.",
+      "Interactive slicers to filter by leading party, margin, and constituency.",
+      "Clean, decision-ready layout for exploring regional insights."
+    ],
+    "technologies": ["Power BI", "Data Visualization", "Data Cleaning"],
+    "image": "",
+    "github_url": "https://github.com/sarthakpanbude",
+    "live_url": "",
+    "featured": true,
+    "status": "Completed",
+    "accent": "purple"
+  },
+  {
+    "id": 3,
+    "slug": "vendor-shop-dashboard",
+    "title": "Vendor Shop Dashboard",
+    "category": "Data Analytics",
+    "short_description": "Analytics dashboard concept for tracking vendor performance, sales trends, and inventory metrics.",
+    "description": "A structured dashboard project focused on vendor and shop analytics. Detailed project notes, screenshots, GitHub repository, and live demo link can be updated directly in data/projects.json or the future Admin Panel.",
+    "highlights": [
+      "Designed for monitoring vendor sales and operational metrics.",
+      "Editable entry ready for custom screenshots and live links."
+    ],
+    "technologies": ["Power BI", "Excel", "Data Cleaning"],
+    "image": "",
+    "github_url": "https://github.com/sarthakpanbude",
+    "live_url": "",
+    "featured": true,
+    "status": "Editable Entry",
+    "accent": "cyan"
+  },
+  {
+    "id": 4,
+    "slug": "zepto-dashboard",
+    "title": "Zepto Dashboard",
+    "category": "Data Analytics",
+    "short_description": "Quick-commerce style analytics dashboard built to explore orders, categories, and product insights.",
+    "description": "A quick-commerce data analytics dashboard project designed to explore sales and product trends. Detailed project summary, screenshots, and links can be updated in data/projects.json or via the future Admin Panel.",
+    "highlights": [
+      "Category-focused KPI layout inspired by quick-commerce analytics.",
+      "Editable entry ready for custom screenshots and live links."
+    ],
+    "technologies": ["Power BI", "DAX", "SQL"],
+    "image": "",
+    "github_url": "https://github.com/sarthakpanbude",
+    "live_url": "",
+    "featured": true,
+    "status": "Editable Entry",
+    "accent": "violet"
+  },
+  {
+    "id": 5,
+    "slug": "training-management-system",
+    "title": "Training Management System",
+    "category": "Web Development",
+    "short_description": "Web application for organizing training workflows, records, and structured management tasks.",
+    "description": "A web development project focused on managing training workflows and structured records. Project screenshots, repository links, and detailed features can be customized in data/projects.json or through the future Admin Panel.",
+    "highlights": [
+      "Structured web architecture with PHP and MySQL readiness.",
+      "Editable entry ready for custom screenshots and live links."
+    ],
+    "technologies": ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+    "image": "",
+    "github_url": "https://github.com/sarthakpanbude",
+    "live_url": "",
+    "featured": true,
+    "status": "Editable Entry",
+    "accent": "blue"
+  },
+  {
+    "id": 6,
+    "slug": "technoquiz",
+    "title": "TechnoQuiz",
+    "category": "Web Development",
+    "short_description": "Interactive quiz platform designed for engaging technical assessments and practice.",
+    "description": "An interactive web-based quiz project built to deliver engaging technical questions and instant feedback. Update screenshots, repository links, and full details anytime in data/projects.json or the future Admin Panel.",
+    "highlights": [
+      "Focused on clean user interaction and responsive quiz layouts.",
+      "Editable entry ready for custom screenshots and live links."
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript", "PHP"],
+    "image": "",
+    "github_url": "https://github.com/sarthakpanbude",
+    "live_url": "",
+    "featured": true,
+    "status": "Editable Entry",
+    "accent": "purple"
+  }
+]
